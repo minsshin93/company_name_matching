@@ -1,17 +1,16 @@
-# Synthetic Company Name Matching
+# Company Name Matching Algorithm
 
 This project uses text matching to identify potential related-party relationships between exporters and importers. The company names and labels are fictional, and the 50 example pairs are included to present the general methodology, not to report findings from real data.
 
-## Run
+## Data
 
-Requires Python 3.10 or later.
+The dataset contains 50 fictional exporter–importer name pairs. The synthetic names were designed with reference to patterns in company-name text in actual dataset and reflect common challenges in name matching:
 
-```bash
-pip install -r requirements.txt
-python name_matching.py
-```
+1. Differences in punctuation, spacing, and legal-form suffixes.
+2. Spelling variations and minor typos.
+3. Generic business terms that appear in the names of different companies.
 
-The script reads `data/synthetic_company_name_pairs_50.csv` and prints observed legal-suffix patterns, selected restricted-word candidates, candidate-match metrics, and a sensitivity table.
+Each pair is labeled to indicate whether the two names refer to the same fictional company.
 
 ## Method overview
 
